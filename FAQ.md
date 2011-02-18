@@ -2,9 +2,9 @@
 1. Check whether the judge daemon is running. The process's name should be php or php.exe
 1. If the daemon quits by itself, check your PHP log (default to syslog or Windows NT events log) for detail error messages.
 
-## What the difference between local sandbox and ideone.com?
+## What the difference between sandbox and ideone.com?
 
-OJ currently supports two kinds of judge engine: local sandbox and ideone.com. The following table describes the difference.
+OJ currently supports two kinds of judge engine: sandbox and ideone.com. The following table describes the difference.
 
 <table>
   <tr>
