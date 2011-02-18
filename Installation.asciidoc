@@ -89,7 +89,7 @@ to ensure the daemon is running.
 
 Run the following command to create judge daemon:
 
-```windows
+```bat
 C:\PHP\php.exe \PATH\TO\MOODLE\mod\assignment\type\onlinejudge\judged.php
 ```
 
