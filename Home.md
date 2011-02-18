@@ -1,4 +1,4 @@
-This plugin is designed for courses involving programming. It can automatically grade programming assignments by testing the submissions by customizable test cases (http://en.wikipedia.org/wiki/ACM_International_Collegiate_Programming_Contest[ACM-ICPC]/http://en.wikipedia.org/wiki/Online_judge[Online Judge] style). 
+This plugin is designed for courses involving programming. It can automatically grade programming assignments by testing the submissions by customizable test cases ([ACM-ICPC](http://en.wikipedia.org/wiki/ACM_International_Collegiate_Programming_Contest)/[Online Judge](http://en.wikipedia.org/wiki/Online_judgestyle)). 
 
 * [[Features]]
 * [Download](https://github.com/hit-moodle/onlinejudge/archives/master)
