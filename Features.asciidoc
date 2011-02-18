@@ -1,4 +1,4 @@
-Onlinejudge is inherited from Moodle's standard assignment type - uploadsingle. So it gets all uploadsingle functions and has following additional features:
+Onlinejudge is inherited from Moodle's standard assignment type - http://docs.moodle.org/en/Upload_a_single_file_assignment[uploadsingle]. So it gets all uploadsingle functions and has following additional features:
 
   * Support both Linux and Windows.
   * Locally run C/C++ code in sophisticated http://sourceforge.net/projects/libsandbox/[libsandbox] environment to prevent attacks (e.g. rebooting system, accessing files/network, consuming/occupying system resources). (Linux only)
