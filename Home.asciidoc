@@ -1,23 +1,9 @@
 This plugin is designed for courses involving programming. It can automatically grade programming assignments by testing the submissions by customizable test cases (http://en.wikipedia.org/wiki/ACM_International_Collegiate_Programming_Contest[ACM-ICPC]/http://en.wikipedia.org/wiki/Online_judge[Online Judge] style). 
 
-[[Features]]
-
-
-= How to get/use =
-
-See [[Installation]]
-
-= Credits =
-
-This project is sponsored by http://www.cs.hit.edu.cn[School of Computer Science and Techonolgy], and http://software.hit.edu.cn[School of Software] in http://www.hit.edu.cn[HIT].
-
-This plugin learned and copied much from arkaitz.garro(AT gmail.com)'s http://cvs.moodle.org/contrib/plugins/mod/assignment/type/program/[program (or called epaile) assignment type] which stopped developing in 2007. 
-
-Other contributors:
-
-  * 施兴 (paradisehit AT gmail.com) designed and implemented the prototype. 
-  * 刘禹 (pineapple.liu AT gmail.com）gave much help and advices. 
-  * 刘琦卿 (lqq0205 AT foxmail.com) contributed many codes.
+* [[Features]]
+* Download
+* [[Documents]]
+* [[Credits]]
 
 = TODO =
 
