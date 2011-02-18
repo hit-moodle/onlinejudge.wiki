@@ -17,7 +17,7 @@ OJ currently supports two kinds of judge engine: sandbox and ideone.com. The fol
     <th>Safe</th>
   </tr>
   <tr>
-    <td>Local sandbox</td>
+    <td>sandbox</td>
     <td>Linux only</td>
     <td>Not required</td>
     <td>Depends on your server load. Normally faster than ideone.com</td>
