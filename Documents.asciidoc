@@ -1,4 +1,4 @@
 * [[Installation]]
 * [[Upgrade]]
 * Usage - The same as other standard assignment types. Follow its inline help.
-* [FAQ]
+* [[FAQ]]
