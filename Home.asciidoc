@@ -3,12 +3,6 @@ This plugin is designed for courses involving programming. It can automatically 
 * [[Features]]
 * Download
 * [[Documents]]
+* [[Screenshots]]
 * [[Credits]]
-
-= TODO =
-
-  * Backup and restore. (Waiting for Moodle 2.0)
-
-= Screenshot =
-
-[[http://sunner-projects.googlecode.com/svn/trunk/screenshots/online_judge.jpg]]
+* [[TODO]]
