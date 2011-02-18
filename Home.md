@@ -6,7 +6,7 @@ This plugin is designed for courses involving programming. It can automatically 
     * [[Installation]]
     * [[Upgrade]]
     * Usage - The same as other standard assignment types. Follow its inline help.
-    * [FAQ]
+    * [[FAQ]]
 * [[Screenshots]]
 * [[Credits]]
 * [[TODO]]
