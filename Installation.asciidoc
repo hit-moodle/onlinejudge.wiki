@@ -1,8 +1,18 @@
-== 1. Download Online Judge ==
+== 1. Download ==
+
+=== 1.1. Download source package
 
 Download latest version from https://github.com/hit-moodle/onlinejudge/archives/master
 
 Untar/unzip, rename dirname to *onlinejudge* and put it into <Installed Moodle Directory>/mod/assignment/type/
+
+=== 1.2. Download via git
+
+```bash
+cd <Installed Moodle Directory>/mod/assignment/type/
+git clone git://github.com/hit-moodle/onlinejudge.git
+git checkout -b for_moodle_19 origin/for_moodle_19
+```
 
 == 2. Make sandbox ==
 
