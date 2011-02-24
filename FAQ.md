@@ -1,3 +1,5 @@
+If you have any question, just edit the page and leave question here. We will answer it later.
+
 ## Why pending forever?
 1. Check whether the judge daemon is running. The process's name should be php or php.exe
 1. If the daemon quits by itself, check your PHP log (default to syslog or Windows NT events log) for detail error messages.
