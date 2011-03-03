@@ -1,4 +1,4 @@
-_If you have any question, just edit the page and leave question here. Somebody will answer it later._
+_If you have any question, just edit the page and leave question here. We will answer it later._
 
 ## Why pending forever?
 1. Check whether the judge daemon is running. The process's name should be php or php.exe
