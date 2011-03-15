@@ -2,7 +2,7 @@
 
 === 1.1. Download source package
 
-Download latest version from https://github.com/hit-moodle/onlinejudge/archives/for_moodle_19
+Download latest code from https://github.com/hit-moodle/onlinejudge/archives/master
 
 Untar/unzip, rename dirname to *onlinejudge* and put it into <Installed Moodle Directory>/mod/assignment/type/
 
