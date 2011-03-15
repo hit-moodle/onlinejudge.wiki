@@ -11,7 +11,6 @@ Untar/unzip, rename dirname to *onlinejudge* and put it into <Installed Moodle D
 ```bash
 cd <Installed Moodle Directory>/mod/assignment/type/
 git clone git://github.com/hit-moodle/onlinejudge.git
-git checkout -b for_moodle_19 origin/for_moodle_19
 ```
 
 == 2. Make sandbox ==
