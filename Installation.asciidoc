@@ -17,7 +17,7 @@ git clone git://github.com/hit-moodle/onlinejudge.git
 
 *_Linux only. Windows users skip to next step._*
 
-Requirement: Linux 2.6.x, gcc 4.x and make
+Prerequisite: gcc and make. libc development library for i386 if using sandbox on 64-bit Linux.
 
 In mod/assignment/type/onlinejudge/sandbox/, run:
 
@@ -31,7 +31,7 @@ The last line of make's output must be *All testcases are OK*.
 
 *_Users who want to use ideone.com should do this step. Windows users can use ideone.com only_*
 
-Requirement: php with soap extension
+Prerequisite: php with soap extension
 
 . register here: http://ideone.com/account/register 
 . After activation, login and set *API password* here: http://ideone.com/account/ 
