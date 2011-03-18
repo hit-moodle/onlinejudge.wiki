@@ -1,5 +1,22 @@
 _If you have any question, just edit the page and leave question here. We will answer it later._
 
+## Why restricted function?
+To protect your server, sandbox allows only a limited number of system calls to be called in submissions. Normally, the program, which read data from stdin, process data in CPU, and write results to stdout, can not get this error. If your program matchs the situation but get this error, run the following commands in shell:
+
+```bash
+uname -a
+gcc -v
+cd /path/to/moodle/mod/assignment/type/onlinejudge/
+cd sandbox
+make test
+cd ..
+./languages/c.sh yourprog.c a.out  # use ./languages/cpp.sh for C++ code
+./sandbox/sand a.out
+echo $?
+strace ./a.out 
+```
+Send youprog.c, a.out and the output of all the above commands to sunner@gmail.com
+
 ## Why pending forever?
 1. Check whether the judge daemon is running. The process's name should be php or php.exe
 1. If the daemon quits by itself, check your PHP log (default to syslog or Windows NT events log) for detail error messages.
