@@ -18,6 +18,7 @@ git clone git://github.com/hit-moodle/onlinejudge.git
 *_Linux only. Windows users skip to next step._*
 
 Prerequisite:
+
 * make
 * gcc, g++
 * libc-dev-i386, libstdc++-multilib (64 bit only)
