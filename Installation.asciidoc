@@ -17,7 +17,11 @@ git clone git://github.com/hit-moodle/onlinejudge.git
 
 *_Linux only. Windows users skip to next step._*
 
-Prerequisite: gcc and make. libc development library for i386 if using sandbox on 64-bit Linux.
+Prerequisite:
+
+* make
+* gcc, g++
+* libc-dev-i386, libstdc++-multilib (64 bit only)
 
 In mod/assignment/type/onlinejudge/sandbox/, run:
 
