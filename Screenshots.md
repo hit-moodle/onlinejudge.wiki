@@ -1,1 +1,1 @@
-[[http://sunner-projects.googlecode.com/svn/trunk/screenshots/online_judge.jpg]]
+[[online_judge.jpg|frame|alt=Online Judge Screenshot]]
